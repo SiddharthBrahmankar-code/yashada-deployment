@@ -153,11 +153,20 @@ export default async function AboutPage({ params }) {
           <div className={styles.storyGrid}>
             <div className={styles.founderCard}>
               <div style={{ textAlign: 'center', padding: '2rem' }}>
-                <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '1.5rem', opacity: 0.8 }}>
-                  <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="var(--clr-accent)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                    <circle cx="12" cy="7" r="4"></circle>
-                  </svg>
+                <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '1.5rem' }}>
+                  <img
+                    src="/images/about/founder.jpg"
+                    alt="Dilip Brahmankar — Founder & Proprietor, Yashada Enterprises"
+                    style={{
+                      width: '180px',
+                      height: '180px',
+                      borderRadius: '50%',
+                      objectFit: 'cover',
+                      objectPosition: 'top center',
+                      border: '2px solid var(--clr-accent)',
+                      boxShadow: '0 8px 30px rgba(0,0,0,0.5)',
+                    }}
+                  />
                 </div>
                 <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.5rem', fontWeight: 700, color: 'var(--clr-text-light)', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '0.5rem' }}>
                   Dilip Brahmankar
