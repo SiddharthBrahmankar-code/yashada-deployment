@@ -158,9 +158,9 @@ export default async function AboutPage({ params }) {
                     src="/images/about/founder.jpg"
                     alt="Dilip Brahmankar — Founder & Proprietor, Yashada Enterprises"
                     style={{
-                      width: '180px',
-                      height: '180px',
-                      borderRadius: '50%',
+                      width: '260px',
+                      height: '300px',
+                      borderRadius: '16px',
                       objectFit: 'cover',
                       objectPosition: 'top center',
                       border: '2px solid var(--clr-accent)',
