@@ -39,7 +39,6 @@ export default function InquiryProvider({ children }) {
       if (prev.find((p) => p.id === product.id)) return prev;
       return [...prev, { id: product.id, name: product.name }];
     });
-    setIsSidebarOpen(true);
   };
 
   const removeItem = (id) => {
