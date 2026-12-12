@@ -35,23 +35,23 @@ export default function Footer() {
           <div>
             <h4 className={styles.colTitle}>Products</h4>
             <div className={styles.links}>
-              <Link href={`/${lang}/products#adhesive-tape`}>Adhesive &amp; Plating Tapes</Link>
-              <Link href={`/${lang}/products#polyester-tape`}>Insulation Tapes</Link>
-              <Link href={`/${lang}/products#nylon-cable-tie`}>Cable Ties</Link>
-              <Link href={`/${lang}/products#brass-cable-glands`}>Haria Cable Glands</Link>
-              <Link href={`/${lang}/products#busbar-support`}>Busbar Systems</Link>
-              <Link href={`/${lang}/products#panel-hardware`}>Panel Hardware</Link>
+              <Link href={`/${lang}/products?category=adhesive-tape`}>Adhesive &amp; Plating Tapes</Link>
+              <Link href={`/${lang}/products?category=polyester-tape`}>Insulation Tapes</Link>
+              <Link href={`/${lang}/products?category=nylon-cable-tie`}>Cable Ties</Link>
+              <Link href={`/${lang}/products?category=brass-cable-glands`}>Haria Cable Glands</Link>
+              <Link href={`/${lang}/products?category=busbar-support`}>Busbar Systems</Link>
+              <Link href={`/${lang}/products?category=panel-hardware`}>Panel Hardware</Link>
             </div>
           </div>
 
           <div>
             <h4 className={styles.colTitle}>Brands</h4>
             <div className={styles.links}>
-              <Link href={`/${lang}/brands`}>Steelgrip</Link>
-              <Link href={`/${lang}/brands`}>Woer</Link>
-              <Link href={`/${lang}/brands`}>Haria</Link>
-              <Link href={`/${lang}/brands`}>Technova</Link>
-              <Link href={`/${lang}/brands`}>Achem Wonder</Link>
+              <Link href={`/${lang}/products?brand=Steelgrip`}>Steelgrip</Link>
+              <Link href={`/${lang}/products?brand=Woer`}>Woer</Link>
+              <Link href={`/${lang}/products?brand=Haria`}>Haria</Link>
+              <Link href={`/${lang}/products?brand=Technova`}>Technova</Link>
+              <Link href={`/${lang}/products?brand=${encodeURIComponent('Achem Wonder')}`}>Achem Wonder</Link>
             </div>
           </div>
 

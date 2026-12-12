@@ -2,7 +2,8 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect, Suspense } from 'react';
+import { useSearchParams } from 'next/navigation';
 import Fuse from 'fuse.js';
 import { usePostHog } from 'posthog-js/react';
 import productsData from '@/data/products.json';
@@ -63,11 +64,27 @@ function FilterDropdown({ label, value, options, onChange }) {
 }
 
 /* ── Products Page ─────────────────────────────────────── */
-export default function ProductsPage() {
+function ProductsContent() {
   const { addItem, items } = useInquiry();
   const categories = productsData.categories;
-  const [activeCategory, setActiveCategory] = useState('all');
-  const [activeBrand, setActiveBrand] = useState('all');
+  const searchParams = useSearchParams();
+  const [activeCategory, setActiveCategory] = useState(searchParams.get('category') || 'all');
+  const [activeBrand, setActiveBrand] = useState(searchParams.get('brand') || 'all');
+
+  useEffect(() => {
+    const urlCat = searchParams.get('category');
+    const urlBrand = searchParams.get('brand');
+    if (urlCat) {
+      setActiveCategory(urlCat);
+      setActiveBrand('all');
+    } else if (urlBrand) {
+      setActiveBrand(urlBrand);
+      setActiveCategory('all');
+    } else {
+      setActiveCategory('all');
+      setActiveBrand('all');
+    }
+  }, [searchParams]);
   const [searchQuery, setSearchQuery] = useState('');
   const posthog = usePostHog();
   const { t, lang } = useTranslation();
@@ -454,5 +471,13 @@ export default function ProductsPage() {
         </div>
       </section>
     </>
+  );
+}
+
+export default function ProductsPage() {
+  return (
+    <Suspense fallback={<div className="section--dark" style={{ minHeight: '60vh' }} />}>
+      <ProductsContent />
+    </Suspense>
   );
 }
