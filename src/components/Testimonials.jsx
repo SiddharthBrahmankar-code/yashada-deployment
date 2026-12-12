@@ -66,7 +66,7 @@ export default function Testimonials() {
           toggleActions: 'play none none none',
         },
         y: 40,
-        opacity: 0,
+        opacity: 0.92,
         duration: 0.8,
         stagger: 0.15,
       });
@@ -81,7 +81,7 @@ export default function Testimonials() {
             toggleActions: 'play none none none',
           },
           y: 50,
-          opacity: 0,
+          opacity: 0.92,
           scale: 0.96,
           duration: 0.7,
           delay: i * 0.12,
@@ -100,7 +100,7 @@ export default function Testimonials() {
           <div className="label" style={{ marginBottom: '1rem' }}>
             What Our Clients Say
           </div>
-          <h2 className="ourstory__heading">
+          <h2 className="heading-2">
             TRUSTED BY <span className="accent">INDUSTRY</span>
           </h2>
           <p

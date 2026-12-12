@@ -1,6 +1,7 @@
 'use client';
 
-import { useState, useCallback } from 'react';
+import { useState, useCallback, useEffect } from 'react';
+import { useInquiry } from '@/providers/InquiryProvider';
 import styles from './contact.module.css';
 
 export default function ContactPage() {
@@ -15,6 +16,17 @@ export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
   const [errors, setErrors] = useState({});
   const [touched, setTouched] = useState({});
+  const { items } = useInquiry();
+
+  useEffect(() => {
+    if (items.length > 0) {
+      setFormData((prev) =>
+        prev.product
+          ? prev
+          : { ...prev, product: items.map((i) => `${i.name} (x${i.quantity || 1})`).join(', ') }
+      );
+    }
+  }, [items]);
 
   const validate = useCallback((data) => {
     const errs = {};
@@ -98,7 +110,7 @@ export default function ContactPage() {
       <section className={`section--dark ${styles.hero}`}>
         <div className="container">
           <div className="label" style={{ marginBottom: '1rem' }}>Get in Touch</div>
-          <h1 className="ourstory__heading" style={{ marginBottom: '1rem' }}>
+          <h1 className="heading-1" style={{ marginBottom: '1rem' }}>
             LET&apos;S TALK<br />
             <span className="accent">BUSINESS</span>
           </h1>
@@ -118,7 +130,7 @@ export default function ContactPage() {
             {/* Form */}
             <div className={styles.formContainer}>
               <h2
-                className="ourstory__heading"
+                className="heading-2"
                 style={{ fontSize: 'var(--fs-h3)', marginBottom: '2rem' }}
               >
                 SEND US AN <span className="accent">INQUIRY</span>
@@ -215,7 +227,7 @@ export default function ContactPage() {
             {/* Contact Info */}
             <div>
               <h2
-                className="ourstory__heading"
+                className="heading-2"
                 style={{ fontSize: 'var(--fs-h3)', marginBottom: '2rem' }}
               >
                 CONTACT <span className="accent">INFO</span>

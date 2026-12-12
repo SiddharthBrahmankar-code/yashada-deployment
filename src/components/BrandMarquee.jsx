@@ -25,7 +25,7 @@ export default function BrandMarquee() {
           toggleActions: 'play none none none',
         },
         y: 40,
-        opacity: 0,
+        opacity: 0.92,
         duration: 0.8,
         stagger: 0.15,
       });

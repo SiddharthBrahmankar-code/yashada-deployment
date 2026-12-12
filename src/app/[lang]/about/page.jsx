@@ -19,7 +19,7 @@ export default async function AboutPage({ params }) {
       <section className={`section--dark ${styles.hero}`}>
         <div className="container">
           <div className="label" style={{ marginBottom: '1rem' }}>About Us</div>
-          <h1 className="ourstory__heading" style={{ marginBottom: '1.5rem' }}>
+          <h1 className="heading-1" style={{ marginBottom: '1.5rem' }}>
             BUILT ON <span className="accent">TRUST</span>,<br />
             DRIVEN BY <span className="accent">QUALITY</span>
           </h1>
@@ -41,7 +41,7 @@ export default async function AboutPage({ params }) {
               <div className="label" style={{ marginBottom: '1rem' }}>
                 Our Story
               </div>
-              <h2 className="ourstory__heading" style={{ fontSize: 'var(--fs-h2)', marginBottom: '1.5rem' }}>
+              <h2 className="heading-2" style={{ marginBottom: '1.5rem' }}>
                 FROM A SMALL <span className="accent">WORKSHOP</span><br />
                 TO A TRUSTED NAME
               </h2>
@@ -56,7 +56,7 @@ export default async function AboutPage({ params }) {
                   Today, we operate from our facility at Shree Sai Industrial Estate, serving
                   panel builders, OEMs, and electrical contractors across Maharashtra and beyond.
                   We manufacture self-adhesive tapes in-house and are authorized distributors
-                  for 8 leading brands.
+                  for 7 leading brands.
                 </p>
                 <p>
                   Our philosophy is simple: provide the right product, at the right price,
@@ -81,7 +81,7 @@ export default async function AboutPage({ params }) {
         <div className="container">
           <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
             <div className="label" style={{ marginBottom: '1rem' }}>Why Choose Us</div>
-            <h2 className="ourstory__heading">
+            <h2 className="heading-2">
               OUR <span className="accent">PROMISE</span>
             </h2>
           </div>
@@ -169,7 +169,7 @@ export default async function AboutPage({ params }) {
               <div className="label" style={{ marginBottom: '1rem' }}>
                 The Founder
               </div>
-              <h2 className="ourstory__heading" style={{ fontSize: 'var(--fs-h2)', marginBottom: '1.5rem' }}>
+              <h2 className="heading-2" style={{ marginBottom: '1.5rem' }}>
                 DILIP <span className="accent">BRAHMANKAR</span>
               </h2>
               <p style={{ color: 'var(--clr-text-muted)', lineHeight: 1.8, marginBottom: '1.5rem' }}>
@@ -202,7 +202,7 @@ export default async function AboutPage({ params }) {
       {/* CTA */}
       <section className={`section--dark ${styles.sectionCenter}`}>
         <div className="container">
-          <h2 className="ourstory__heading" style={{ marginBottom: '1.5rem' }}>
+          <h2 className="heading-2" style={{ marginBottom: '1.5rem' }}>
             LET&apos;S <span className="accent">WORK TOGETHER</span>
           </h2>
           <p style={{ color: 'var(--clr-text-muted)', maxWidth: 500, margin: '0 auto 2rem', fontSize: '1.1rem' }}>

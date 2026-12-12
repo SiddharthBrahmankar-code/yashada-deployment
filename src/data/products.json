@@ -20,7 +20,7 @@
           "name": "Masking Tape",
           "description": "High-quality crepe paper masking tape for powder coating, painting, carpentry, and surface protection applications.",
           "specs": { "Brand": "Yashada" },
-          "image": "/images/products/real/Masking tape.png"
+          "image": "/images/products/real/Masking tape.jpg"
         },
         {
           "id": "masking-tapes-for-plating",
@@ -110,7 +110,7 @@
       "name": "Adhesive Tape",
       "tagline": "Industrial Adhesive Solutions",
       "description": "Manufacturer and supplier of a wide range of industrial adhesive tapes including Steelgrip & Achem Wonder insulation tapes, Technova masking & plating tapes, polyester tapes, and foam gaskets.",
-      "image": "/images/products/real/Masking tape.png",
+      "image": "/images/products/real/Masking tape.jpg",
       "featured": true,
       "products": [
         {
@@ -132,7 +132,7 @@
           "name": "Masking Tape",
           "description": "Crepe paper masking tape for powder coating, carpentry, painting, and surface protection applications.",
           "specs": { "Brand": "Yashada" },
-          "image": "/images/products/real/Masking tape.png"
+          "image": "/images/products/real/Masking tape.jpg"
         },
         {
           "id": "masking-tapes-for-plating-prod",

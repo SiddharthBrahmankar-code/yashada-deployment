@@ -17,18 +17,18 @@ export default function CTASection() {
       /* Label + heading reveal */
       gsap.from(el.querySelector('.label'), {
         scrollTrigger: { trigger: el, start: 'top 85%', toggleActions: 'play none none none' },
-        y: 20, opacity: 0, duration: 0.4, ease: 'power3.out',
+        y: 20, opacity: 0.92, duration: 0.4, ease: 'power3.out',
       });
       gsap.from(el.querySelector(`.${styles.heading}`), {
         scrollTrigger: { trigger: el, start: 'top 82%', toggleActions: 'play none none none' },
-        y: 40, opacity: 0, duration: 0.6, ease: 'power3.out',
+        y: 40, opacity: 0.92, duration: 0.6, ease: 'power3.out',
       });
 
       /* Cards stagger — from the bottom */
       el.querySelectorAll(`.${styles.card}`).forEach((card, i) => {
         gsap.from(card, {
           scrollTrigger: { trigger: card, start: 'top 95%', toggleActions: 'play none none none' },
-          y: 60, opacity: 0, scale: 0.94,
+          y: 60, opacity: 0.92, scale: 0.94,
           duration: 0.7, delay: i * 0.12, ease: 'power3.out',
         });
       });

@@ -70,10 +70,13 @@ function ProductsContent() {
   const searchParams = useSearchParams();
   const [activeCategory, setActiveCategory] = useState(searchParams.get('category') || 'all');
   const [activeBrand, setActiveBrand] = useState(searchParams.get('brand') || 'all');
+  const [searchQuery, setSearchQuery] = useState(searchParams.get('q') || '');
 
   useEffect(() => {
     const urlCat = searchParams.get('category');
     const urlBrand = searchParams.get('brand');
+    const urlQuery = searchParams.get('q');
+    setSearchQuery(urlQuery || '');
     if (urlCat) {
       setActiveCategory(urlCat);
       setActiveBrand('all');
@@ -85,7 +88,7 @@ function ProductsContent() {
       setActiveBrand('all');
     }
   }, [searchParams]);
-  const [searchQuery, setSearchQuery] = useState('');
+  // synced above from searchParams
   const posthog = usePostHog();
   const { t, lang } = useTranslation();
 
@@ -196,7 +199,7 @@ function ProductsContent() {
       >
         <div className="container">
           <div className="label" style={{ marginBottom: '1rem' }}>Our Products</div>
-          <h1 className="ourstory__heading" style={{ marginBottom: '1rem' }}>
+          <h1 className="heading-1" style={{ marginBottom: '1rem' }}>
             INDUSTRIAL <span className="accent">TAPES</span> &<br />
             ELECTRICAL <span className="accent">COMPONENTS</span>
           </h1>
@@ -302,7 +305,7 @@ function ProductsContent() {
                     {category.brand || 'Yashada Enterprises'}
                   </div>
                   <h2
-                    className="ourstory__heading"
+                    className="heading-2"
                     style={{ fontSize: 'var(--fs-h2)', marginBottom: '0.75rem', textShadow: '0 4px 20px rgba(0,0,0,0.5)' }}
                   >
                     {category.name.toUpperCase()}
@@ -443,7 +446,7 @@ function ProductsContent() {
       {/* Bottom CTA */}
       <section className="section--dark" style={{ padding: 'var(--space-section) 0', textAlign: 'center' }}>
         <div className="container">
-          <h2 className="ourstory__heading" style={{ marginBottom: '1.5rem' }}>
+          <h2 className="heading-2" style={{ marginBottom: '1.5rem' }}>
             CAN&apos;T FIND WHAT <span className="accent">YOU NEED</span>?
           </h2>
           <p style={{ color: 'var(--clr-text-muted)', maxWidth: 500, margin: '0 auto 2rem' }}>

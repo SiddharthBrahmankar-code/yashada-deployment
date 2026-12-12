@@ -24,7 +24,7 @@ const features = [
       </svg>
     ),
     title: 'Distribution Network',
-    desc: 'Authorized distributors for 8+ leading brands — ensuring genuine products and the best wholesale rates across Maharashtra.',
+    desc: 'Authorized distributors for 7 leading brands — ensuring genuine products and competitive wholesale rates across Maharashtra.',
   },
   {
     icon: (
@@ -33,7 +33,7 @@ const features = [
       </svg>
     ),
     title: 'Technical Expertise',
-    desc: '18+ years of hands-on experience — we help panel builders and contractors choose the exact right product for every application.',
+    desc: '20+ years of hands-on experience — we help panel builders and contractors choose the exact right product for every application.',
   },
 ];
 
@@ -47,24 +47,24 @@ export default function OurStory() {
       /* Label + heading reveal */
       gsap.from(section.querySelector('.label'), {
         scrollTrigger: { trigger: section, start: 'top 80%', toggleActions: 'play none none none' },
-        y: 30, opacity: 0, duration: 0.5, ease: 'power3.out',
+        y: 30, opacity: 0.92, duration: 0.5, ease: 'power3.out',
       });
       gsap.from(section.querySelector(`.${styles.heading}`), {
         scrollTrigger: { trigger: section, start: 'top 78%', toggleActions: 'play none none none' },
-        y: 50, opacity: 0, duration: 0.8, ease: 'power3.out',
+        y: 50, opacity: 0.92, duration: 0.8, ease: 'power3.out',
       });
 
       /* Story columns */
       gsap.from(section.querySelectorAll(`.${styles.columns} p`), {
         scrollTrigger: { trigger: section.querySelector(`.${styles.columns}`), start: 'top 85%', toggleActions: 'play none none none' },
-        y: 40, opacity: 0, duration: 0.7, stagger: 0.15, ease: 'power3.out',
+        y: 40, opacity: 0.92, duration: 0.7, stagger: 0.15, ease: 'power3.out',
       });
 
       /* Feature cards — staggered entrance */
       section.querySelectorAll(`.${styles.featureCard}`).forEach((card, i) => {
         gsap.from(card, {
           scrollTrigger: { trigger: card, start: 'top 90%', toggleActions: 'play none none none' },
-          y: 60, opacity: 0, scale: 0.95,
+          y: 60, opacity: 0.92, scale: 0.95,
           duration: 0.7, delay: i * 0.12, ease: 'power3.out',
         });
       });
@@ -74,7 +74,7 @@ export default function OurStory() {
       if (statsBox) {
         gsap.from(statsBox, {
           scrollTrigger: { trigger: statsBox, start: 'top 90%', toggleActions: 'play none none none' },
-          y: 40, opacity: 0, scale: 0.98, duration: 0.7, ease: 'power3.out',
+          y: 40, opacity: 0.92, scale: 0.98, duration: 0.7, ease: 'power3.out',
         });
       }
     }, sectionRef);

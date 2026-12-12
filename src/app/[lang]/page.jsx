@@ -1,5 +1,6 @@
 import HeroExperience from '@/components/HeroExperience';
 import WhatWeDo from '@/components/WhatWeDo';
+import PanelBuilderFinder from '@/components/PanelBuilderFinder';
 import PinnedProducts from '@/components/PinnedProducts';
 import StatsCounter from '@/components/StatsCounter';
 import BrandMarquee from '@/components/BrandMarquee';
@@ -11,6 +12,7 @@ export default function Home() {
     <>
       <HeroExperience />
       <WhatWeDo />
+      <PanelBuilderFinder />
       <PinnedProducts />
       <StatsCounter />
       <BrandMarquee />

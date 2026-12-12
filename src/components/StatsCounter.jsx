@@ -10,7 +10,7 @@ gsap.registerPlugin(ScrollTrigger);
 const stats = [
   { number: 40, suffix: '+', label: 'Products' },
   { number: 7, suffix: '', label: 'Brand Partners' },
-  { number: 18, suffix: '+', label: 'Years Experience' },
+  { number: 20, suffix: '+', label: 'Years Experience' },
   { number: 500, suffix: '+', label: 'Clients Served' },
 ];
 
@@ -28,7 +28,7 @@ export default function StatsCounter() {
           toggleActions: 'play none none none',
         },
         y: 40,
-        opacity: 0,
+        opacity: 0.92,
         duration: 0.8,
       });
 
@@ -43,7 +43,7 @@ export default function StatsCounter() {
             toggleActions: 'play none none none',
           },
           y: 30,
-          opacity: 0,
+          opacity: 0.92,
           scale: 0.95,
           duration: 0.6,
           delay: i * 0.1,
@@ -84,7 +84,7 @@ export default function StatsCounter() {
           <div className="label" style={{ marginBottom: '1rem' }}>
             Trusted Across India
           </div>
-          <h2 className="ourstory__heading">
+          <h2 className="heading-2">
             NUMBERS THAT <span className="accent">SPEAK</span>
           </h2>
         </div>

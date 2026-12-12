@@ -1,6 +1,7 @@
 .brandMarquee { padding: var(--space-section) 0; overflow: hidden; position: relative; }
 .track { display: flex; width: max-content; animation: marquee 40s linear infinite; gap: 1.5rem; }
-.track:hover { animation-play-state: paused; }
+.track:hover,
+.track:focus-within { animation-play-state: paused; }
 .card {
   flex-shrink: 0; width: 260px;
   border-radius: var(--radius-xl); overflow: hidden;

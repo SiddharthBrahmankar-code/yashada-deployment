@@ -34,7 +34,7 @@ export default function NotFound() {
 
         {/* Heading */}
         <h1
-          className="ourstory__heading"
+          className="heading-1"
           style={{ fontSize: 'var(--fs-h2)', marginBottom: '1.5rem' }}
         >
           PAGE <span className="accent">NOT FOUND</span>
@@ -63,7 +63,7 @@ export default function NotFound() {
           <Link href="/products" className="btn btn--glass">
             Browse Products
           </Link>
-          <Link href="/contact" className="btn btn--outline">
+          <Link href="/en/contact" className="btn btn--glass">
             Contact Us
           </Link>
         </div>

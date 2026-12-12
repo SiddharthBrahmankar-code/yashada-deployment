@@ -15,6 +15,7 @@ const products = [
   {
     heading: 'Adhesive & Sealing Tapes',
     badge: 'Manufacturer',
+    categoryId: 'adhesive-tape',
     desc: 'We manufacture and supply a comprehensive range of industrial adhesive and sealing tapes for electrical, plating, packaging, and surface protection applications.',
     image: '/images/products/adhesive_tapes.png',
     items: ['PVC Insulation Tape', 'Masking Tape', 'Masking Tapes for Plating', 'Foam Gasket (Self Adhesive)', 'EPDM / Neoprene Foam Gasket', 'Fiber Glass Tape (Self Adhesive)', 'Floor Marking Tape', 'BOPP Packaging Tape', 'Polyester Tapes (for Transformers & Coils)', 'Surface Protection Tape', 'D Shape PU Foam Gasket', 'Anti Skid Tapes', 'Security Void Tape', 'Double Sided Tape', 'Cross Filament Tape', 'HDPE Tarpaulin Tape', 'Aluminium Foil Tape'],
@@ -22,6 +23,7 @@ const products = [
   {
     heading: 'Cable Management',
     badge: 'Distributor',
+    categoryId: 'brass-cable-glands',
     desc: 'Complete cable management solutions — ties, Haria brass glands, lugs, spiral sleeves, and accessories for professional electrical installations.',
     image: '/images/products/nylon_cable_ties.png',
     items: ['Nylon Cable Ties', 'Cable Wire Zip Ties', 'Aluminium & Copper Lugs', 'Copper Insulated Lugs', 'Brass Cable Glands (Haria — D.C. & S.C.)', 'PVC Cable Glands', 'End Sealing Lugs (Bootlace)', 'Spiral Sleeve', 'Solar MC4 Connector'],
@@ -29,6 +31,7 @@ const products = [
   {
     heading: 'Panel Building Components',
     badge: 'Panel Hardware',
+    categoryId: 'panel-hardware',
     desc: 'Complete range of electrical panel hardware and building components — locks, keys, hinges, supports, channels, sleeves, and insulation materials.',
     image: '/images/products/panel-hardware-showcase.jpg',
     items: ['Finger Type Busbar Support', 'Busbar Insulators', 'MCB Din Rail Channel', 'PVC Channels (Cable Duct)', 'DC Panel Locks & Keys', 'Spring Panel Hinges', 'Heat Shrinkable Sleeve (Woer)', 'Spiral Sleeve'],
@@ -127,16 +130,25 @@ export default function ProductShowcase() {
   const itemsRef = useRef([]);
 
   useEffect(() => {
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) return;
+
     const ctx = gsap.context(() => {
-      /* Label reveal */
-      gsap.from(sectionRef.current.querySelector('.product-showcase > .container > .label'), {
-        scrollTrigger: { trigger: sectionRef.current, start: 'top 80%', toggleActions: 'play none none none' },
-        y: 30, opacity: 0, duration: 0.5, ease: 'power3.out',
-      });
-      gsap.from(sectionRef.current.querySelector('.product-showcase > .container > .product-showcase__section-heading'), {
-        scrollTrigger: { trigger: sectionRef.current, start: 'top 78%', toggleActions: 'play none none none' },
-        y: 40, opacity: 0, duration: 0.6, ease: 'power3.out',
-      });
+      const labelEl = sectionRef.current?.querySelector(`.${styles.productShowcase} .label`);
+      const headingEl = sectionRef.current?.querySelector(`.${styles.sectionHeading}`);
+
+      if (labelEl) {
+        gsap.from(labelEl, {
+          scrollTrigger: { trigger: sectionRef.current, start: 'top 80%', toggleActions: 'play none none none' },
+          y: 30, opacity: 0.92, duration: 0.5, ease: 'power3.out',
+        });
+      }
+      if (headingEl) {
+        gsap.from(headingEl, {
+          scrollTrigger: { trigger: sectionRef.current, start: 'top 78%', toggleActions: 'play none none none' },
+          y: 40, opacity: 0.92, duration: 0.6, ease: 'power3.out',
+        });
+      }
 
       /* Each product item — stagger entrance */
       itemsRef.current.forEach((item) => {
@@ -146,11 +158,11 @@ export default function ProductShowcase() {
 
         gsap.from(media, {
           scrollTrigger: { trigger: item, start: 'top 85%', toggleActions: 'play none none none' },
-          x: -60, opacity: 0, duration: 0.8, ease: 'power3.out',
+          x: -60, opacity: 0.92, duration: 0.8, ease: 'power3.out',
         });
         gsap.from(info, {
           scrollTrigger: { trigger: item, start: 'top 85%', toggleActions: 'play none none none' },
-          x: 60, opacity: 0, duration: 0.8, delay: 0.15, ease: 'power3.out',
+          x: 60, opacity: 0.92, duration: 0.8, delay: 0.15, ease: 'power3.out',
         });
       });
     }, sectionRef);
@@ -188,11 +200,23 @@ export default function ProductShowcase() {
               <div className={styles.info}>
                 <h3 className={styles.heading}>{prod.heading}</h3>
                 <p className={styles.desc}>{prod.desc}</p>
-                <ul className={`amber-list ${styles.itemList}`}>
+                <div className={styles.chipWrap}>
                   {prod.items.map((item) => (
-                    <li key={item}>{item}</li>
+                    <Link
+                      key={item}
+                      href={`/${lang}/products?q=${encodeURIComponent(item.replace(/\s*\(.*?\)/g, ''))}`}
+                      className={styles.itemChip}
+                    >
+                      <span className={styles.chipDot} />
+                      {item}
+                    </Link>
                   ))}
-                </ul>
+                </div>
+                <div style={{ marginTop: '1.5rem' }}>
+                  <Link href={`/${lang}/products?category=${prod.categoryId}`} className={styles.exploreLink}>
+                    Explore {prod.heading} &rarr;
+                  </Link>
+                </div>
               </div>
             </div>
           ))}

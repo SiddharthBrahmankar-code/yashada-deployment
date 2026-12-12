@@ -28,7 +28,7 @@
 .logo {
   font-family: var(--font-heading); font-size: 1.4rem; font-weight: 800;
   letter-spacing: var(--ls-wide); text-transform: uppercase;
-  text-decoration: none; color: #ffffff;
+  text-decoration: none; color: var(--clr-text-light);
   transition: all 0.3s ease;
 }
 .logo:hover { drop-shadow: 0 0 15px rgba(255,255,255,0.4); }
@@ -154,4 +154,82 @@
   .mobileNav { animation-duration: 0.01s !important; }
   .mobileNavClosing { animation-duration: 0.01s !important; }
   .mobileNavInner a { animation-duration: 0.01s !important; }
+}
+
+/* Quick Search Pill */
+.searchPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--radius-full);
+  background: var(--clr-glass);
+  border: 1px solid var(--clr-glass-border-strong);
+  color: var(--clr-text-light);
+  font-size: 0.78rem;
+  transition: all var(--duration-fast);
+}
+.searchPill:hover {
+  border-color: var(--clr-accent);
+  color: var(--clr-accent);
+  background: rgba(212, 168, 83, 0.08);
+}
+.searchLabel {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  letter-spacing: 0.03em;
+}
+.searchKbd {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  padding: 0.12rem 0.4rem;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--clr-glass-border-strong);
+  color: var(--clr-text-muted);
+}
+
+/* Language Switcher */
+.langSwitch {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem;
+  border-radius: var(--radius-full);
+  background: var(--clr-glass);
+  border: 1px solid var(--clr-glass-border);
+}
+.langBtn {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-full);
+  color: var(--clr-text-muted);
+  transition: all 0.2s ease;
+}
+.langBtn:hover {
+  color: var(--clr-text-light);
+}
+.langBtnActive {
+  background: var(--clr-accent);
+  color: var(--clr-dark);
+}
+
+@media (max-width: 1180px) {
+  .searchLabel,
+  .searchKbd {
+    display: none;
+  }
+  .searchPill {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .langSwitch {
+    display: none;
+  }
 }

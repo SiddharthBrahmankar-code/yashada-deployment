@@ -35,7 +35,7 @@ export default async function BrandsPage({ params }) {
       >
         <div className="container">
           <div className="label" style={{ marginBottom: '1rem' }}>Our Partners</div>
-          <h1 className="ourstory__heading" style={{ marginBottom: '1.5rem' }}>
+          <h1 className="heading-1" style={{ marginBottom: '1.5rem' }}>
             BRANDS WE<br />
             <span className="accent">DISTRIBUTE</span>
           </h1>
@@ -148,7 +148,7 @@ export default async function BrandsPage({ params }) {
       {/* CTA */}
       <section className="section--dark" style={{ padding: 'var(--space-section) 0', textAlign: 'center' }}>
         <div className="container">
-          <h2 className="ourstory__heading" style={{ marginBottom: '1.5rem' }}>
+          <h2 className="heading-2" style={{ marginBottom: '1.5rem' }}>
             NEED PRODUCTS FROM <span className="accent">THESE BRANDS</span>?
           </h2>
           <p style={{ color: 'var(--clr-text-muted)', maxWidth: 500, margin: '0 auto 2rem' }}>

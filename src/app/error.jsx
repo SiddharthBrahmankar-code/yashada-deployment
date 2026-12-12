@@ -39,7 +39,7 @@ export default function Error({ error, reset }) {
         </div>
 
         {/* Heading */}
-        <h1 className="ourstory__heading" style={{ fontSize: 'var(--fs-h2)', marginBottom: '1.5rem' }}>
+        <h1 className="heading-2" style={{ marginBottom: '1.5rem' }}>
           SOMETHING WENT <span className="accent">WRONG</span>
         </h1>
 
