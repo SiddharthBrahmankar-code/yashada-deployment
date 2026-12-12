@@ -103,9 +103,9 @@ export default function OurStory() {
           </p>
           <p>
             Based in Nashik, Maharashtra — we partner with brands like Steelgrip, 
-            Abro, and Woer to supply everything from cable ties and heat shrink 
-            sleeves to busbar supports and panel hardware — ensuring quality that 
-            powers India&apos;s electrical infrastructure.
+            Technova, Achem Wonder, Haria, and Woer to supply everything from cable 
+            ties and heat shrink sleeves to cable glands, busbar supports, and panel 
+            hardware — ensuring quality that powers India&apos;s electrical infrastructure.
           </p>
         </div>
 
@@ -126,7 +126,7 @@ export default function OurStory() {
           {[
             ['40+', 'Products'],
             ['500+', 'Clients'],
-            ['3', 'Brand Partners'],
+            ['5', 'Brand Partners'],
             ['2005', 'Established'],
           ].map(([num, label]) => (
             <div key={label} className={styles.stat}>

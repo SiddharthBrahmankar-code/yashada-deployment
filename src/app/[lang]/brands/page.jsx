@@ -5,12 +5,12 @@ import { getDictionary } from '@/i18n/dictionaries';
 import styles from './brands.module.css';
 
 export const metadata = {
-  title: 'Our Brands | Steelgrip, Abro, Woer, Haria | Yashada Enterprises',
-  description: 'Authorized distributor for Steelgrip, Abro, Woer, and Haria — India\'s trusted industrial brands for electrical insulation tapes, packing tapes, and heat shrink sleeves.',
-  keywords: ['Steelgrip distributor', 'Abro tape', 'Woer heat shrink', 'Haria masking tape', 'industrial brands nashik', 'Yashada Enterprises'],
+  title: 'Our Brands | Steelgrip, Woer, Haria, Technova, Achem Wonder | Yashada Enterprises',
+  description: 'Authorized distributor for Steelgrip, Woer, Haria, Technova, and Achem Wonder — trusted industrial brands for electrical insulation tapes, masking tapes, brass cable glands, and heat shrink sleeves.',
+  keywords: ['Steelgrip distributor', 'Woer heat shrink', 'Haria cable glands', 'Technova tapes', 'Achem Wonder tape', 'industrial brands nashik', 'Yashada Enterprises'],
   openGraph: {
     title: 'Our Brands | Yashada Enterprises',
-    description: 'Direct distributors for India\'s leading industrial tape and electrical component manufacturers.',
+    description: 'Direct distributors for leading industrial tape and electrical component manufacturers.',
   }
 };
 

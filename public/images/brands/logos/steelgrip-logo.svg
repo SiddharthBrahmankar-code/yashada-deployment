@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" width="420" height="140">
+  <rect width="420" height="140" rx="12" fill="#0d3b82"/>
+  <rect x="0" y="92" width="420" height="48" rx="0" fill="#c8191e"/>
+  <rect x="0" y="0" width="420" height="140" rx="12" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.15"/>
+  <!-- Top tri-color band matching Steelgrip+ tape core -->
+  <rect x="130" y="0" width="53" height="16" fill="#0b6e35"/>
+  <rect x="183" y="0" width="54" height="16" fill="#d91e24"/>
+  <rect x="237" y="0" width="53" height="16" fill="#1356b8"/>
+  <text x="210" y="68" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', Impact, sans-serif" font-size="40" font-weight="900" fill="#ffffff" letter-spacing="2">STEELGRIP+</text>
+  <text x="210" y="122" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" letter-spacing="3">PVC INSULATION TAPE</text>
+</svg>

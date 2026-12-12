@@ -15,23 +15,23 @@ const products = [
   {
     heading: 'Adhesive & Sealing Tapes',
     badge: 'Manufacturer',
-    desc: 'We manufacture and supply a comprehensive range of industrial adhesive and sealing tapes for electrical, packaging, and surface protection applications.',
+    desc: 'We manufacture and supply a comprehensive range of industrial adhesive and sealing tapes for electrical, plating, packaging, and surface protection applications.',
     image: '/images/products/adhesive_tapes.png',
-    items: [ 'PVC Insulation Tape','Masking Tape','Foam Gasket (self adhesive)','EPDM/Neoperene Foam Gasket','Fiber Glass Tape (self adhesive)','Floor Marking Tape','BOPP packaging tape','Polyester Tapes (for Transformers and coils)','Surface Protection Tape', 'D Shape PU Foam Gasket', 'Anti Skid Tapes', 'Security Void Tape', 'Double Sided Tape',  'Cross Filament Tape', 'HDPE Tarpaulin Tape', 'Aluminium Foil Tape'],
+    items: ['PVC Insulation Tape', 'Masking Tape', 'Masking Tapes for Plating', 'Foam Gasket (Self Adhesive)', 'EPDM / Neoprene Foam Gasket', 'Fiber Glass Tape (Self Adhesive)', 'Floor Marking Tape', 'BOPP Packaging Tape', 'Polyester Tapes (for Transformers & Coils)', 'Surface Protection Tape', 'D Shape PU Foam Gasket', 'Anti Skid Tapes', 'Security Void Tape', 'Double Sided Tape', 'Cross Filament Tape', 'HDPE Tarpaulin Tape', 'Aluminium Foil Tape'],
   },
   {
     heading: 'Cable Management',
     badge: 'Distributor',
-    desc: 'Complete cable management solutions — ties, glands, lugs, sleeves, and accessories for professional electrical installations.',
+    desc: 'Complete cable management solutions — ties, Haria brass glands, lugs, spiral sleeves, and accessories for professional electrical installations.',
     image: '/images/products/nylon_cable_ties.png',
-    items: ['Nylon Cable Ties', 'Cable Wire Zip Ties', 'Aluminium & Copper Lugs', 'Copper Insulated Lugs', 'Brass Cable Glands (D.C. & S.C.)', 'PVC Cable Glands', 'End Sealing Lugs (Bootlace)', 'Solar MC4 Connector'],
+    items: ['Nylon Cable Ties', 'Cable Wire Zip Ties', 'Aluminium & Copper Lugs', 'Copper Insulated Lugs', 'Brass Cable Glands (Haria — D.C. & S.C.)', 'PVC Cable Glands', 'End Sealing Lugs (Bootlace)', 'Spiral Sleeve', 'Solar MC4 Connector'],
   },
   {
     heading: 'Panel Building Components',
     badge: 'Panel Hardware',
-    desc: 'Complete range of electrical panel building components — supports, channels, sleeves, locks, hinges, and insulation materials.',
-    image: '/images/products/busbar_support.png',
-    items: ['Finger Type Busbar Support', 'Busbar Insulators', 'MCB Din Rail Channel', 'PVC Channels (Cable Duct)', 'DC Panel Locks & Keys', 'Heat Shrinkable Sleeve (Woer)', 'Spiral Sleeve'],
+    desc: 'Complete range of electrical panel hardware and building components — locks, keys, hinges, supports, channels, sleeves, and insulation materials.',
+    image: '/images/products/panel-hardware-showcase.jpg',
+    items: ['Finger Type Busbar Support', 'Busbar Insulators', 'MCB Din Rail Channel', 'PVC Channels (Cable Duct)', 'DC Panel Locks & Keys', 'Spring Panel Hinges', 'Heat Shrinkable Sleeve (Woer)', 'Spiral Sleeve'],
   },
 ];
 
@@ -106,18 +106,18 @@ const DealIcon = ({ type }) => {
 };
 
 const alsoDeals = [
-  { name: 'PVC Sleeves', icon: 'shield', desc: 'Wire identification', slug: 'pvc-sleeves-product' },
-  { name: 'White Ferruling Tube', icon: 'target', desc: 'Wire marking', slug: 'white-ferruling-tube' },
-  { name: 'Tie Mount', icon: 'pin', desc: 'Cable routing bases', slug: 'tie-mount-sticking-saddle' },
-  { name: 'Ferruling Ribbon', icon: 'printer', desc: 'Machine ribbon', slug: 'ribbon-ferruling-machine' },
+  { name: 'Masking Tapes for Plating', icon: 'shield', desc: 'High-temp plating tape', slug: 'masking-tapes-for-plating' },
+  { name: 'Spiral Sleeve', icon: 'link', desc: 'Helical cable bundling', slug: 'spiral-sleeve' },
+  { name: 'PVC Sleeves', icon: 'shield', desc: 'Wire identification', slug: 'pvc-insulation-sleeve-prod' },
+  { name: 'Ferrule Printing Sleeve', icon: 'target', desc: 'Wire marking tubes', slug: 'ferrule-printing-sleeve-prod' },
+  { name: 'Spring Panel Hinges', icon: 'grid', desc: 'Panel door hardware', slug: 'spring-panel-hinges' },
+  { name: 'Die Cast Panel Locks', icon: 'lock', desc: 'Enclosure security', slug: 'die-cast-panel-locks-prod' },
+  { name: 'Die Cast Panel Key', icon: 'pin', desc: 'Panel door keys', slug: 'die-cast-panel-key-prod' },
+  { name: 'PVC Channels (Cable Duct)', icon: 'box', desc: 'Slotted panel routing', slug: 'pvc-channels-cable-duct' },
   { name: 'Crimping Tools', icon: 'wrench', desc: 'Lug termination', slug: 'lugs-crimping-tools' },
-  { name: 'U Shape Rubber Gasket', icon: 'circle', desc: 'Edge protection', slug: 'u-shape-rubber-gasket' },
-  { name: 'Tissue Tape', icon: 'box', desc: 'Bonding tape', slug: 'tissue-tape' },
-  { name: 'Security Tape', icon: 'lock', desc: 'Tamper evident', slug: 'security-void-tape' },
-  { name: 'Adhesive Foam Gasket', icon: 'grid', desc: 'Sealing & cushioning', slug: 'adhesive-foam-gasket' },
-  { name: 'Electrical Insulation Tape', icon: 'zap', desc: 'Multi-colour tapes', slug: 'electrical-insulation-tapes' },
-  { name: 'Double Sided Tissue Tape', icon: 'link', desc: 'Lightweight bonding', slug: 'double-sided-tissue-tapes' },
-  { name: 'Busbar Sleeve', icon: 'thermometer', desc: 'Heat shrink insulation', slug: 'busbar-sleeve-heat-shrink' },
+  { name: 'D-Shaped Foam Weatherstrip', icon: 'circle', desc: 'Panel sealing gasket', slug: 'd-shaped-foam-weatherstrip-gasket' },
+  { name: 'Achem Wonder PVC Tape', icon: 'zap', desc: 'Colour-coded insulation', slug: 'achem-wonder-pvc-tape' },
+  { name: 'Heat Shrinkable Sleeve', icon: 'thermometer', desc: 'Woer insulation tubing', slug: 'heat-shrinkable-sleeve-woer' },
 ];
 
 export default function ProductShowcase() {

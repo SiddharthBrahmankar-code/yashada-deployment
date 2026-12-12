@@ -18,7 +18,7 @@ const testimonials = [
   },
   {
     quote:
-      'We source all our insulation tapes from Yashada. Their Steelgrip and Abro range is genuine, and Dilip bhai always ensures we get the best rates in the market.',
+      'We source all our insulation and masking tapes from Yashada. Their Steelgrip and Technova range is genuine, and Dilip bhai always ensures we get the best rates in the market.',
     name: 'Suresh Kale',
     role: 'Electrical Contractor',
     initials: 'SK',

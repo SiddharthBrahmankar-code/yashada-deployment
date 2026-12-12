@@ -226,7 +226,7 @@ export default function AdminPage() {
         </div>
         <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1rem' }}>
           <input style={{ ...styles.input, flex: 1 }} value={specKey} onChange={(e) => setSpecKey(e.target.value)} placeholder="Key (e.g. Brand)" />
-          <input style={{ ...styles.input, flex: 1 }} value={specVal} onChange={(e) => setSpecVal(e.target.value)} placeholder="Value (e.g. Abro)" />
+          <input style={{ ...styles.input, flex: 1 }} value={specVal} onChange={(e) => setSpecVal(e.target.value)} placeholder="Value (e.g. Steelgrip)" />
           <button style={styles.btnSmall} onClick={() => {
             if (specKey && specVal) {
               set('specs', { ...form.specs, [specKey]: specVal });

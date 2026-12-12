@@ -4,21 +4,30 @@
       "id": "featured-products",
       "name": "Featured Products",
       "tagline": "Our Real Product Range",
-      "description": "A curated selection of key products from Yashada Enterprises — from insulation tapes and PVC sleeves to busbar supports, DIN rails, and panel hardware.",
-      "image": "/images/products/real/Steelgrip insulation tape.png",
+      "description": "A curated selection of key products from Yashada Enterprises — from insulation and plating tapes, PVC & spiral sleeves to Haria cable glands, busbar supports, DIN rails, and panel hardware.",
+      "image": "/images/products/panel-hardware-showcase.jpg",
       "featured": true,
       "products": [
         {
           "id": "steelgrip-insulation-tape",
           "name": "Steelgrip Insulation Tape",
-          "description": "Premium quality Steelgrip brand PVC electrical insulation tape with excellent dielectric strength and moisture resistance.",
+          "description": "Premium quality Steelgrip brand PVC electrical insulation tape with excellent dielectric strength and fire-retardant moisture resistance.",
+          "specs": { "Brand": "Steelgrip" },
           "image": "/images/products/real/Steelgrip insulation tape.png"
         },
         {
           "id": "masking-tape",
           "name": "Masking Tape",
           "description": "High-quality crepe paper masking tape for powder coating, painting, carpentry, and surface protection applications.",
+          "specs": { "Brand": "Technova" },
           "image": "/images/products/real/Masking tape.png"
+        },
+        {
+          "id": "masking-tapes-for-plating",
+          "name": "Masking Tapes for Plating",
+          "description": "Chemical-resistant and high-temperature masking tape engineered for electroplating, anodizing, and precision metal finishing processes.",
+          "specs": { "Brand": "Technova" },
+          "image": "/images/products/real/Masking tapes for plating.jpg"
         },
         {
           "id": "polyester-insulation-tape",
@@ -37,6 +46,12 @@
           "name": "Ferrule Printing Sleeve",
           "description": "White PVC ferruling tubes for wire end identification and marking in switchgear and control panels.",
           "image": "/images/products/real/Ferrule printing sleeve.png"
+        },
+        {
+          "id": "spiral-sleeve",
+          "name": "Spiral Sleeve",
+          "description": "Flexible polyethylene spiral cable wrapping sleeve for neat wire bundling, branching, and abrasion protection inside panels and harnesses.",
+          "image": "/images/products/real/Spiral sleeve.jpg"
         },
         {
           "id": "busbar-insulation",
@@ -69,6 +84,12 @@
           "image": "/images/products/real/Die cast panel key.png"
         },
         {
+          "id": "spring-panel-hinges-feat",
+          "name": "Spring Panel Hinges",
+          "description": "Heavy-duty industrial spring-loaded electrical enclosure hinges for smooth door mounting and quick pin release.",
+          "image": "/images/products/real/Spring panel hinges.jpg"
+        },
+        {
           "id": "d-shaped-foam-weatherstrip",
           "name": "D-Shaped Foam Weatherstrip",
           "description": "D-shaped polyurethane foam weatherstrip gasket for sealing, cushioning, and vibration dampening in electrical panels and enclosures.",
@@ -80,22 +101,37 @@
       "id": "adhesive-tape",
       "name": "Adhesive Tape",
       "tagline": "Industrial Adhesive Solutions",
-      "description": "Manufacturer and supplier of a wide range of industrial adhesive tapes including surface protection, foam gasket, anti-skid, masking, and polyester tapes.",
+      "description": "Manufacturer and supplier of a wide range of industrial adhesive tapes including Steelgrip & Achem Wonder insulation tapes, Technova masking & plating tapes, polyester tapes, and foam gaskets.",
       "image": "/images/products/real/Masking tape.png",
       "featured": true,
       "products": [
         {
-          "id": "steelgrip-insulation-tape-prod",
+          "id": "steel-grip-insulation-tape-prod",
           "name": "Steelgrip Insulation Tape",
           "description": "Premium quality Steelgrip brand PVC electrical insulation tape with excellent dielectric strength and moisture resistance.",
           "specs": { "Brand": "Steelgrip" },
           "image": "/images/products/real/Steelgrip insulation tape.png"
         },
         {
+          "id": "achem-wonder-pvc-tape",
+          "name": "Achem Wonder PVC Insulation Tape",
+          "description": "ACHEM Wonder brand colour-coded PVC electrical insulation tape offering high adhesion, flexibility, and 600V insulation protection.",
+          "specs": { "Brand": "Achem Wonder" },
+          "image": "/images/products/ai_clean/electrical_insulation_tape.png"
+        },
+        {
           "id": "masking-tape-prod",
           "name": "Masking Tape",
           "description": "Crepe paper masking tape for powder coating, carpentry, painting, and surface protection applications.",
+          "specs": { "Brand": "Technova" },
           "image": "/images/products/real/Masking tape.png"
+        },
+        {
+          "id": "masking-tapes-for-plating-prod",
+          "name": "Masking Tapes for Plating",
+          "description": "High-temperature, acid- and chemical-resistant masking tapes specifically designed for electroplating, anodizing, and PCB/metal masking.",
+          "specs": { "Brand": "Technova" },
+          "image": "/images/products/real/Masking tapes for plating.jpg"
         },
         {
           "id": "polyester-insulation-tape-prod",
@@ -108,12 +144,99 @@
           "name": "D-Shaped Foam Weatherstrip",
           "description": "D-shaped polyurethane foam gasket for sealing and cushioning in electrical panels and enclosures.",
           "image": "/images/products/real/D-Shaped Foam Weatherstrip Macro Shot.png"
+        }
+      ]
+    },
+    {
+      "id": "brass-cable-glands",
+      "name": "Brass Cable Glands",
+      "brand": "Haria",
+      "tagline": "Secure Cable Entry",
+      "description": "Haria precision brass cable glands with single and double compression for secure cable entry into enclosures with superior strain relief.",
+      "image": "/images/products/real/Brass cable glands DC.jpg",
+      "featured": true,
+      "products": [
+        {
+          "id": "double-compression-glands",
+          "name": "Double Compression Glands",
+          "description": "Haria brass double compression cable glands for armoured cables, providing weatherproof sealing and superior mechanical strain relief.",
+          "specs": { "Brand": "Haria" },
+          "image": "/images/products/real/Brass cable glands DC.jpg"
         },
         {
-          "id": "surface-protection-tape",
-          "name": "Surface Protection Tape",
-          "description": "Self-adhesive surface protection tape for safeguarding surfaces during manufacturing, transportation, and installation processes.",
-          "image": "/images/products/surface-protection-tape-ai.png"
+          "id": "cable-glands-sc",
+          "name": "Cable Glands - S.C.",
+          "description": "Haria single compression brass cable glands for standard cable entry applications in electrical enclosures and panels.",
+          "specs": { "Brand": "Haria" },
+          "image": "/images/products/real/Brass cable glands SC.jpg"
+        }
+      ]
+    },
+    {
+      "id": "panel-hardware",
+      "name": "Panel Hardware",
+      "tagline": "Enclosure Locks, Hinges & Hardware",
+      "description": "Complete range of electrical enclosure hardware including die cast panel locks, keys, spring panel hinges, DIN rails, and wiring channels.",
+      "image": "/images/products/panel-hardware-showcase.jpg",
+      "featured": true,
+      "products": [
+        {
+          "id": "die-cast-panel-locks-prod",
+          "name": "Die Cast Panel Locks",
+          "description": "Heavy-duty die cast panel locks for securing electrical enclosures and panel doors, available in cam lock and quarter-turn types.",
+          "image": "/images/products/real/Die cast panel locks.png"
+        },
+        {
+          "id": "die-cast-panel-key-prod",
+          "name": "Die Cast Panel Key",
+          "description": "Die cast panel keys for operating enclosure cam locks and panel door latches.",
+          "image": "/images/products/real/Die cast panel key.png"
+        },
+        {
+          "id": "spring-panel-hinges",
+          "name": "Spring Panel Hinges",
+          "description": "Spring-loaded stainless and zinc-plated panel door hinges for electrical enclosures, offering quick removal and reliable alignment.",
+          "image": "/images/products/real/Spring panel hinges.jpg"
+        },
+        {
+          "id": "mcb-din-rail-channel",
+          "name": "MCB Din Rail Channel",
+          "description": "Standard TS35 DIN rail channels for mounting MCBs, terminal blocks, relays, and other panel components.",
+          "image": "/images/products/real/MCB channel (din rail).png"
+        },
+        {
+          "id": "pvc-channels-cable-duct",
+          "name": "PVC Channels (Cable Duct)",
+          "description": "Slotted grey PVC wiring channels and ducts for neat, organized cable routing inside electrical control panels.",
+          "image": "/images/products/real/PVC channels cable duct.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pvc-sleeves",
+      "name": "PVC Sleeves, Ferrules & Spiral Sleeves",
+      "tagline": "Wire Identification & Bundling",
+      "description": "Flexible PVC sleeves, white ferruling tubes, and spiral wrapping sleeves for wire identification, bundling, and abrasion protection.",
+      "image": "/images/products/real/Spiral sleeve.jpg",
+      "featured": false,
+      "products": [
+        {
+          "id": "pvc-insulation-sleeve-prod",
+          "name": "PVC Insulation Sleeve",
+          "description": "Flexible PVC sleeving for wire identification, bundling, and insulation protection in electrical panels.",
+          "image": "/images/products/real/PVC insulation sleeve.png"
+        },
+        {
+          "id": "ferrule-printing-sleeve-prod",
+          "name": "Ferrule Printing Sleeve",
+          "description": "White PVC ferruling tubes for wire end identification and marking in switchgear and control panels.",
+          "image": "/images/products/real/Ferrule printing sleeve.png"
+        },
+        {
+          "id": "spiral-sleeve-prod",
+          "name": "Spiral Sleeve",
+          "description": "Polyethylene spiral wrapping sleeves for neat cable bundling, harness breakout, and abrasion protection.",
+          "image": "/images/products/real/Spiral sleeve.jpg"
         }
       ]
     },
@@ -134,87 +257,28 @@
       ]
     },
     {
-      "id": "pvc-sleeves",
-      "name": "PVC Sleeves & Ferrule Tubes",
-      "tagline": "Wire Identification & Protection",
-      "description": "Flexible PVC sleeves and white ferruling tubes for wire identification, bundling, and insulation protection.",
-      "image": "/images/products/real/PVC insulation sleeve.png",
-      "featured": false,
-      "products": [
-        {
-          "id": "pvc-insulation-sleeve-prod",
-          "name": "PVC Insulation Sleeve",
-          "description": "Flexible PVC sleeving for wire identification, bundling, and insulation protection in electrical panels.",
-          "image": "/images/products/real/PVC insulation sleeve.png"
-        },
-        {
-          "id": "ferrule-printing-sleeve-prod",
-          "name": "Ferrule Printing Sleeve",
-          "description": "White PVC ferruling tubes for wire end identification and marking in switchgear and control panels.",
-          "image": "/images/products/real/Ferrule printing sleeve.png"
-        }
-      ]
-    },
-    {
       "id": "nylon-cable-tie",
       "name": "Nylon Cable Tie",
       "tagline": "Secure Cable Management",
       "description": "Self-locking nylon cable ties for secure wire bundling and cable management in industrial installations.",
-      "image": "/images/products/ai-cable-ties.png",
+      "image": "/images/products/nylon_cable_ties.png",
       "featured": false,
       "products": [
         {
           "id": "nylon-cable-ties",
           "name": "Nylon Cable Ties",
-          "description": "High-quality nylon 6.6 self-locking cable ties available in various sizes for professional cable management.",
-          "image": "/images/products/ai-cable-ties.png"
-        }
-      ]
-    },
-    {
-      "id": "cable-tray",
-      "name": "Cable Tray",
-      "tagline": "Cable Routing Solutions",
-      "description": "PVC channels and cable ducts for organized cable routing inside electrical panels and enclosures.",
-      "image": "/images/products/cable-tray-user.png",
-      "featured": false,
-      "products": [
-        {
-          "id": "pvc-channels-cable-duct",
-          "name": "PVC Channels (Cable Duct)",
-          "description": "PVC wiring channels for organized cable routing inside electrical panels and control enclosures.",
-          "image": "/images/products/pvc-channels-user.png"
-        }
-      ]
-    },
-    {
-      "id": "brass-cable-glands",
-      "name": "Brass Cable Glands",
-      "tagline": "Secure Cable Entry",
-      "description": "Brass cable glands with single and double compression for secure cable entry into enclosures with strain relief.",
-      "image": "/images/products/brass-cable-glands-hq.jpg",
-      "featured": true,
-      "products": [
-        {
-          "id": "double-compression-glands",
-          "name": "Double Compression Glands",
-          "description": "Brass double compression cable glands for secure cable entry with superior strain relief and IP protection.",
-          "image": "/images/products/double-compression-glands-scraped.jpg"
-        },
-        {
-          "id": "cable-glands-sc",
-          "name": "Cable Glands - S.C.",
-          "description": "Single compression brass cable glands for standard cable entry applications in electrical enclosures.",
-          "image": "/images/products/cable-glands-sc-scraped.webp"
+          "description": "High-quality nylon 6.6 self-locking cable ties available in natural and UV-black across sizes for professional cable management.",
+          "image": "/images/products/nylon_cable_ties.png"
         }
       ]
     },
     {
       "id": "heat-shrink-sleeve",
       "name": "Heat Shrink Sleeve",
+      "brand": "Woer",
       "tagline": "Insulation & Protection",
       "description": "Woer brand heat-shrinkable sleeves for electrical insulation, strain relief, and cable protection.",
-      "image": "/images/products/heat-shrink-user.png",
+      "image": "/images/products/ai_clean/heat_shrink_sleeve.png",
       "featured": true,
       "products": [
         {
@@ -222,7 +286,7 @@
           "name": "Heat Shrinkable Sleeve - Woer",
           "description": "Woer brand heat-shrinkable tubing for electrical insulation, strain relief, and environmental protection of connections.",
           "specs": { "Brand": "Woer" },
-          "image": "/images/products/heat-shrink-user.png"
+          "image": "/images/products/ai_clean/heat_shrink_sleeve.png"
         }
       ]
     },
@@ -259,56 +323,18 @@
       ]
     },
     {
-      "id": "mcb-channel",
-      "name": "MCB Channel (DIN Rail)",
-      "tagline": "DIN Rail Mounting",
-      "description": "MCB DIN rail channels for mounting miniature circuit breakers and other rail-mounted components.",
-      "image": "/images/products/real/MCB channel (din rail).png",
-      "featured": false,
-      "products": [
-        {
-          "id": "mcb-din-rail-channel",
-          "name": "MCB Din Rail Channel",
-          "description": "Standard TS35 DIN rail channels for mounting MCBs, terminal blocks, relays, and other panel components.",
-          "image": "/images/products/real/MCB channel (din rail).png"
-        }
-      ]
-    },
-    {
-      "id": "panel-locks-keys",
-      "name": "Panel Locks & Keys",
-      "tagline": "Enclosure Security",
-      "description": "Die cast panel locks and keys for securing electrical enclosures and panel doors.",
-      "image": "/images/products/real/Die cast panel locks.png",
-      "featured": false,
-      "products": [
-        {
-          "id": "die-cast-panel-locks-prod",
-          "name": "Die Cast Panel Locks",
-          "description": "Heavy-duty die cast panel locks for securing electrical enclosures and panel doors.",
-          "image": "/images/products/real/Die cast panel locks.png"
-        },
-        {
-          "id": "die-cast-panel-key-prod",
-          "name": "Die Cast Panel Key",
-          "description": "Die cast panel keys for operating panel locks on electrical enclosures.",
-          "image": "/images/products/real/Die cast panel key.png"
-        }
-      ]
-    },
-    {
       "id": "crimping-tools",
       "name": "Crimping Tools",
       "tagline": "Professional Termination Tools",
       "description": "Cable lugs crimping tools for precise and reliable cable lug terminations in electrical installations.",
-      "image": "/images/products/crimping-tool-user.png",
+      "image": "/images/products/ai_clean/crimping_tools.png",
       "featured": false,
       "products": [
         {
           "id": "lugs-crimping-tools",
           "name": "Lugs Crimping Tools",
           "description": "Professional crimping tools for precise and reliable cable lug terminations, available in hydraulic and manual types.",
-          "image": "/images/products/crimping-tool-user.png"
+          "image": "/images/products/ai_clean/crimping_tools.png"
         }
       ]
     },

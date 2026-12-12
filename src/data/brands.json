@@ -4,33 +4,41 @@
             "id": "steelgrip",
             "name": "Steelgrip",
             "tagline": "PVC Insulation Tape",
-            "description": "India's trusted PVC insulation tape brand by Pidilite for electrical wiring, harnessing, and colour coding.",
-            "logo": "/images/brands/logos/steelgrip-logo.png",
-            "image": "/images/brands/logos/steelgrip-logo.png"
+            "description": "Trusted PVC electrical insulation tape brand known for fire-retardant performance, high dielectric strength, and reliable wiring protection.",
+            "logo": "/images/brands/logos/steelgrip-logo.svg",
+            "image": "/images/brands/logos/steelgrip-logo.svg"
         },
         {
             "id": "woer",
             "name": "Woer",
             "tagline": "Heat Shrink Sleeves",
-            "description": "Premium heat-shrinkable tubing for electrical insulation, strain relief, and cable protection.",
+            "description": "Premium heat-shrinkable tubing and sleeves for electrical insulation, strain relief, and busbar/cable protection.",
             "logo": "/images/brands/logos/woer-logo.png",
             "image": "/images/brands/logos/woer-logo.png"
         },
         {
-            "id": "abro",
-            "name": "Abro",
-            "tagline": "Masking & Adhesive Tapes",
-            "description": "Abro brand adhesive and masking tapes for industrial, automotive, and general-purpose applications.",
-            "logo": "/images/brands/logos/abro-logo.jpg",
-            "image": "/images/brands/logos/abro-logo.jpg"
-        },
-        {
             "id": "haria",
             "name": "Haria",
-            "tagline": "Paper Masking Tape",
-            "description": "Premium paper masking tape used in powder coating, carpentry, painting, and surface protection.",
-            "logo": "/images/brands/logos/haria-logo.svg",
-            "image": "/images/brands/logos/haria-logo.svg"
+            "tagline": "Brass Cable Glands",
+            "description": "Haria Metals — precision-engineered single and double compression brass cable glands and enclosure entry accessories.",
+            "logo": "/images/brands/logos/haria-logo.png",
+            "image": "/images/brands/logos/haria-logo.png"
+        },
+        {
+            "id": "technova",
+            "name": "Technova",
+            "tagline": "Masking & Adhesive Tapes",
+            "description": "Technova Tapes (India) — industrial crepe paper masking tapes, plating masking tapes, and specialized adhesive tape solutions.",
+            "logo": "/images/brands/logos/technova-logo.jpg",
+            "image": "/images/brands/logos/technova-logo.jpg"
+        },
+        {
+            "id": "achem-wonder",
+            "name": "Achem Wonder",
+            "tagline": "PVC Insulation & Industrial Tapes",
+            "description": "ACHEM Technology's Wonder brand — globally recognized PVC electrical insulation tapes and pressure-sensitive industrial adhesive tapes.",
+            "logo": "/images/brands/logos/achem-wonder-logo.png",
+            "image": "/images/brands/logos/achem-wonder-logo.png"
         }
     ]
 }

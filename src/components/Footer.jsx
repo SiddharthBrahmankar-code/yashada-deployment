@@ -35,24 +35,23 @@ export default function Footer() {
           <div>
             <h4 className={styles.colTitle}>Products</h4>
             <div className={styles.links}>
-              <Link href={`/${lang}/products#self-adhesive-tapes`}>Adhesive Tapes</Link>
-              <Link href={`/${lang}/products#electrical-insulation-tapes`}>Insulation Tapes</Link>
-              <Link href={`/${lang}/products#nylon-cable-ties`}>Cable Ties</Link>
-              <Link href={`/${lang}/products#brass-cable-glands`}>Cable Glands</Link>
+              <Link href={`/${lang}/products#adhesive-tape`}>Adhesive &amp; Plating Tapes</Link>
+              <Link href={`/${lang}/products#polyester-tape`}>Insulation Tapes</Link>
+              <Link href={`/${lang}/products#nylon-cable-tie`}>Cable Ties</Link>
+              <Link href={`/${lang}/products#brass-cable-glands`}>Haria Cable Glands</Link>
               <Link href={`/${lang}/products#busbar-support`}>Busbar Systems</Link>
-              <Link href={`/${lang}/products#cable-tray`}>Channels & Hardware</Link>
+              <Link href={`/${lang}/products#panel-hardware`}>Panel Hardware</Link>
             </div>
           </div>
 
           <div>
             <h4 className={styles.colTitle}>Brands</h4>
             <div className={styles.links}>
-              <Link href={`/${lang}/brands`}>Surelock</Link>
-              <Link href={`/${lang}/brands`}>Woer</Link>
-              <Link href={`/${lang}/brands`}>Premium</Link>
               <Link href={`/${lang}/brands`}>Steelgrip</Link>
+              <Link href={`/${lang}/brands`}>Woer</Link>
               <Link href={`/${lang}/brands`}>Haria</Link>
-              <Link href={`/${lang}/brands`}>Jainson</Link>
+              <Link href={`/${lang}/brands`}>Technova</Link>
+              <Link href={`/${lang}/brands`}>Achem Wonder</Link>
             </div>
           </div>
 
