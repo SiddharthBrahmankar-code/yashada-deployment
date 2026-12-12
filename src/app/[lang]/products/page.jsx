@@ -345,11 +345,6 @@ function ProductsContent() {
                   >
                     <Link href={`/${lang}/products/${product.id}`} style={{ position: 'absolute', inset: 0, zIndex: 1 }} aria-label={`View ${product.name}`} />
                     <div className={styles.productImage}>
-                      {product.specs?.Brand && (
-                        <div className={styles.specTag}>
-                          Brand: <span>{product.specs.Brand}</span>
-                        </div>
-                      )}
                       {product.image ? (
                         <Image
                           src={product.image}

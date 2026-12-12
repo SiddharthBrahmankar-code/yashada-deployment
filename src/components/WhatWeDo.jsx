@@ -126,7 +126,7 @@ export default function OurStory() {
           {[
             ['40+', 'Products'],
             ['500+', 'Clients'],
-            ['5', 'Brand Partners'],
+            ['7', 'Brand Partners'],
             ['2005', 'Established'],
           ].map(([num, label]) => (
             <div key={label} className={styles.stat}>

@@ -17,6 +17,22 @@
             "image": "/images/brands/logos/woer-logo.png"
         },
         {
+            "id": "ener",
+            "name": "Ener",
+            "tagline": "Heat Shrink Sleeves",
+            "description": "Ener heat-shrinkable sleeves for electrical insulation, cable jointing, strain relief, and panel wiring protection.",
+            "logo": "/images/brands/logos/ener-logo.svg",
+            "image": "/images/brands/logos/ener-logo.svg"
+        },
+        {
+            "id": "bharat",
+            "name": "Bharat",
+            "tagline": "Busbar Sleeves",
+            "description": "Bharat heat-shrinkable busbar sleeves for medium and high-voltage busbar insulation and phase identification in switchgear panels.",
+            "logo": "/images/brands/logos/bharat-logo.svg",
+            "image": "/images/brands/logos/bharat-logo.svg"
+        },
+        {
             "id": "haria",
             "name": "Haria",
             "tagline": "Brass Cable Glands",
@@ -27,8 +43,8 @@
         {
             "id": "technova",
             "name": "Technova",
-            "tagline": "Masking & Adhesive Tapes",
-            "description": "Technova Tapes (India) — industrial crepe paper masking tapes, plating masking tapes, and specialized adhesive tape solutions.",
+            "tagline": "Glass Cloth & Polyester Tapes",
+            "description": "Technova Tapes (India) — self-adhesive glass cloth tapes, polyester insulation tapes, and specialized industrial adhesive solutions.",
             "logo": "/images/brands/logos/technova-logo.jpg",
             "image": "/images/brands/logos/technova-logo.jpg"
         },

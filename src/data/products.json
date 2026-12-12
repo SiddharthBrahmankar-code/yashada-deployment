@@ -19,21 +19,29 @@
           "id": "masking-tape",
           "name": "Masking Tape",
           "description": "High-quality crepe paper masking tape for powder coating, painting, carpentry, and surface protection applications.",
-          "specs": { "Brand": "Technova" },
+          "specs": { "Brand": "Yashada" },
           "image": "/images/products/real/Masking tape.png"
         },
         {
           "id": "masking-tapes-for-plating",
-          "name": "Masking Tapes for Plating",
-          "description": "Chemical-resistant and high-temperature masking tape engineered for electroplating, anodizing, and precision metal finishing processes.",
-          "specs": { "Brand": "Technova" },
+          "name": "20m Insulation Tape for Plating",
+          "description": "Big 20m industrial-grade chemical-resistant and high-temperature insulation tape engineered for electroplating, anodizing, and precision metal finishing.",
+          "specs": { "Brand": "Yashada", "Length": "20m" },
           "image": "/images/products/real/Masking tapes for plating.jpg"
+        },
+        {
+          "id": "glass-cloth-tape",
+          "name": "Self Adhesive Glass Cloth Tape",
+          "description": "Technova high-temperature self-adhesive woven fiberglass cloth tape for coil wrapping, motor insulation, and heavy-duty thermal protection.",
+          "specs": { "Brand": "Technova" },
+          "image": "/images/products/real/Self adhesive glass cloth tape.jpg"
         },
         {
           "id": "polyester-insulation-tape",
           "name": "Polyester Insulation Tape",
-          "description": "High-tensile polyester film tape with excellent electrical insulation properties for transformers, motors, and coil wrapping.",
-          "image": "/images/products/real/Polyester insulation tape.png"
+          "description": "Technova high-tensile polyester film tape with excellent electrical insulation properties for transformers, motors, and coil wrapping.",
+          "specs": { "Brand": "Technova" },
+          "image": "/images/products/real/Polyester insulation tape.jpg"
         },
         {
           "id": "pvc-insulation-sleeve",
@@ -55,7 +63,7 @@
         },
         {
           "id": "busbar-insulation",
-          "name": "Busbar Insulation",
+          "name": "Busbar Insulator",
           "description": "DMC/SMC busbar insulators for secure insulation and support of busbars in power distribution and switchgear systems.",
           "image": "/images/products/real/Busbar insulation.png"
         },
@@ -123,21 +131,29 @@
           "id": "masking-tape-prod",
           "name": "Masking Tape",
           "description": "Crepe paper masking tape for powder coating, carpentry, painting, and surface protection applications.",
-          "specs": { "Brand": "Technova" },
+          "specs": { "Brand": "Yashada" },
           "image": "/images/products/real/Masking tape.png"
         },
         {
           "id": "masking-tapes-for-plating-prod",
-          "name": "Masking Tapes for Plating",
-          "description": "High-temperature, acid- and chemical-resistant masking tapes specifically designed for electroplating, anodizing, and PCB/metal masking.",
-          "specs": { "Brand": "Technova" },
+          "name": "20m Insulation Tape for Plating",
+          "description": "Big 20m high-temperature, acid- and chemical-resistant insulation tape specifically designed for electroplating, anodizing, and PCB/metal masking.",
+          "specs": { "Brand": "Yashada", "Length": "20m" },
           "image": "/images/products/real/Masking tapes for plating.jpg"
+        },
+        {
+          "id": "glass-cloth-tape-prod",
+          "name": "Self Adhesive Glass Cloth Tape",
+          "description": "Technova high-temperature self-adhesive woven fiberglass cloth tape for transformer, motor, and thermal insulation.",
+          "specs": { "Brand": "Technova" },
+          "image": "/images/products/real/Self adhesive glass cloth tape.jpg"
         },
         {
           "id": "polyester-insulation-tape-prod",
           "name": "Polyester Insulation Tape",
-          "description": "High-tensile polyester film tape with excellent electrical insulation properties for transformers and motors.",
-          "image": "/images/products/real/Polyester insulation tape.png"
+          "description": "Technova high-tensile polyester film tape with excellent electrical insulation properties for transformers and motors.",
+          "specs": { "Brand": "Technova" },
+          "image": "/images/products/real/Polyester insulation tape.jpg"
         },
         {
           "id": "d-shaped-foam-weatherstrip-prod",
@@ -274,10 +290,10 @@
     },
     {
       "id": "heat-shrink-sleeve",
-      "name": "Heat Shrink Sleeve",
+      "name": "Heat Shrink & Busbar Sleeves",
       "brand": "Woer",
       "tagline": "Insulation & Protection",
-      "description": "Woer brand heat-shrinkable sleeves for electrical insulation, strain relief, and cable protection.",
+      "description": "Woer and Ener heat-shrinkable sleeves and Bharat busbar sleeves for electrical insulation, strain relief, and busbar/cable protection.",
       "image": "/images/products/ai_clean/heat_shrink_sleeve.png",
       "featured": true,
       "products": [
@@ -287,6 +303,20 @@
           "description": "Woer brand heat-shrinkable tubing for electrical insulation, strain relief, and environmental protection of connections.",
           "specs": { "Brand": "Woer" },
           "image": "/images/products/ai_clean/heat_shrink_sleeve.png"
+        },
+        {
+          "id": "ener-heat-shrink-sleeves",
+          "name": "Ener Heat Shrink Sleeves",
+          "description": "Ener heat-shrinkable sleeves for reliable electrical insulation, cable jointing, and panel wire protection.",
+          "specs": { "Brand": "Ener" },
+          "image": "/images/products/ai_clean/heat_shrink_sleeve.png"
+        },
+        {
+          "id": "bharat-busbar-sleeves",
+          "name": "Bharat Busbar Sleeves",
+          "description": "Bharat heavy-duty heat-shrinkable busbar sleeves for medium and high-voltage busbar insulation and phase identification.",
+          "specs": { "Brand": "Bharat" },
+          "image": "/images/products/ai_clean/spiral_sleeves.png"
         }
       ]
     },
@@ -365,8 +395,9 @@
         {
           "id": "polyester-tapes",
           "name": "Polyester Insulation Tape",
-          "description": "High-tensile polyester film tapes with excellent electrical insulation properties for transformers and motors.",
-          "image": "/images/products/real/Polyester insulation tape.png"
+          "description": "Technova high-tensile polyester film tapes with excellent electrical insulation properties for transformers and motors.",
+          "specs": { "Brand": "Technova" },
+          "image": "/images/products/real/Polyester insulation tape.jpg"
         }
       ]
     }

@@ -9,7 +9,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const stats = [
   { number: 40, suffix: '+', label: 'Products' },
-  { number: 5, suffix: '', label: 'Brand Partners' },
+  { number: 7, suffix: '', label: 'Brand Partners' },
   { number: 18, suffix: '+', label: 'Years Experience' },
   { number: 500, suffix: '+', label: 'Clients Served' },
 ];

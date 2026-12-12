@@ -49,6 +49,8 @@ export default function Footer() {
             <div className={styles.links}>
               <Link href={`/${lang}/products?brand=Steelgrip`}>Steelgrip</Link>
               <Link href={`/${lang}/products?brand=Woer`}>Woer</Link>
+              <Link href={`/${lang}/products?brand=Ener`}>Ener</Link>
+              <Link href={`/${lang}/products?brand=Bharat`}>Bharat</Link>
               <Link href={`/${lang}/products?brand=Haria`}>Haria</Link>
               <Link href={`/${lang}/products?brand=Technova`}>Technova</Link>
               <Link href={`/${lang}/products?brand=${encodeURIComponent('Achem Wonder')}`}>Achem Wonder</Link>
